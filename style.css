@@ -7,7 +7,7 @@
   --moon: #d3ab5f;
   --on-night: #efe7d8;
   --on-night-dim: #a89e8e;
-  --sans: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+  --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", "Segoe UI", sans-serif;
   --song: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
   --book: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
 }
@@ -33,9 +33,9 @@ body {
 }
 
 .sheet {
-  width: min(100%, 1120px);
+  width: min(100%, 1200px);
   margin-inline: auto;
-  padding-inline: 2.5rem;
+  padding-inline: clamp(1.25rem, 4vw, 3rem);
 }
 
 a { color: inherit; text-underline-offset: .2em; text-decoration-thickness: 1px; }
@@ -54,24 +54,12 @@ a:hover { color: var(--mark); }
 .skip:focus { top: 1rem; }
 
 .masthead {
-  background: var(--night) url(/moon.svg) no-repeat right max(3rem, calc(50% - 520px)) center / auto 82%;
+  background: var(--night) url(/moon.svg) no-repeat right max(3rem, calc(50% - 552px)) center / auto 82%;
   color: var(--on-night);
-  padding-block: 1.75rem 3.75rem;
+  padding-block: 1px 3.75rem;
 }
 .masthead a { color: var(--on-night); }
 .masthead :focus-visible { outline-color: var(--moon); }
-
-.masthead nav { display: flex; gap: 2rem; }
-.masthead nav a {
-  display: grid;
-  line-height: 1.3;
-  text-decoration: none;
-  padding-bottom: .35rem;
-  border-bottom: 2px solid transparent;
-}
-.masthead nav a span[lang] { color: var(--on-night-dim); font: .8rem/1.3 var(--book); }
-.masthead nav a:hover { color: var(--moon); }
-.masthead nav a[aria-current] { border-bottom-color: var(--moon); }
 
 h1 {
   margin: 4.5rem 0 0;
@@ -168,9 +156,7 @@ code { font-size: .9em; overflow-wrap: anywhere; }
 .inventory span[lang] { display: block; color: var(--dim); font: .85rem/1.45 var(--book); }
 
 @media (max-width: 860px) {
-  .sheet { padding-inline: 1.25rem; }
   .masthead { background-position: calc(100% + 170px) 45%; background-size: 400px; padding-bottom: 2.75rem; }
-  .masthead nav { gap: 1.5rem; }
   h1 { margin-top: 3rem; }
   .clause, .clause.plain { grid-template-columns: minmax(0, 1fr); padding-block: 1.75rem; }
   .no { font-size: 1.9rem; text-align: left; margin-bottom: .5rem; }
@@ -185,7 +171,7 @@ code { font-size: .9em; overflow-wrap: anywhere; }
 @media print {
   body { background: #fff; color: #000; font-size: 11pt; }
   .masthead, .colophon { background: none; color: #000; padding-block: 0 1rem; }
-  .masthead a, .masthead nav, .skip { display: none; }
+  .masthead a, .skip { display: none; }
   h1 span, .meta, .meta span, .colophon, .colophon a { color: #000; }
   .clause { break-inside: avoid; padding-block: .75rem; }
   .inventory tr { break-inside: avoid; }

@@ -16,7 +16,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 from links import CHATGPT  # noqa: E402
 SITE = "https://horosa.org"
-ASSET_V = "20261218"
+ASSET_V = "20261219"
 
 from content_hans import C as HANS  # noqa: E402
 from content_en import C as EN  # noqa: E402
@@ -132,6 +132,7 @@ def head(c):
 <link rel="icon" href="/icon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="{shots_dir}/{first}-light.webp" media="(prefers-color-scheme: light)">
 <link rel="preload" as="image" href="{shots_dir}/{first}-dark.webp" media="(prefers-color-scheme: dark)">
+<link rel="stylesheet" href="/assets/bar.css?v={ASSET_V}">
 <link rel="stylesheet" href="/assets/site.css?v={ASSET_V}">
 <script type="application/ld+json">{ld}</script>
 </head>"""
@@ -155,6 +156,30 @@ def topbar(c):
 </div>
 </header>
 <div class="hint" id="hint" hidden><div class="wrap"><a href="/"></a><button type="button">{e(c["ui"]["close"])}</button></div></div>"""
+
+
+LEGAL = ("privacy.html", "terms.html", "support.html")
+BAR_START, BAR_END = "<!-- site bar: written by _src/build.py -->", "<!-- /site bar -->"
+
+
+def legal_bar(page):
+    """The home page's top bar, for the policy pages (in English, the site's default language)."""
+    c, here = EN, "/" + page[:-5]
+    cur = lambda h: ' aria-current="page"' if h == here else ""
+    nav = "".join(f'<a href="/{h}">{e(t)}</a>' for h, t in c["nav"])
+    legal = "".join(f'<a href="{h}"{cur(h)}>{e(t)}</a>' for t, h in c["plugin"]["docs"][:3])
+    mlegal = "".join(f'<a href="{h}"{cur(h)}>{e(t)}</a>' for t, (_, h) in zip(c["ui"]["mlegal"], c["plugin"]["docs"][:3]))
+    langs = "".join(f'<li><a href="{p["path"]}" lang="{lang_attr(p)}" hreflang="{lang_attr(p)}">{e(p["lang_name"])}</a></li>' for p in pages())
+    return f"""{BAR_START}
+<header class="bar">
+<div class="wrap">
+<a class="brand" href="/"><img src="/icon.svg" alt="" width="26" height="26">{e(c["brand"])}<span lang="en">Horosa</span></a>
+<nav aria-label="Site" lang="en">{nav}<span class="legal">{legal}</span></nav>
+<nav class="mnav" aria-label="Site" lang="en"><a href="/#chatgpt">{e(c["nav"][0][1])}</a>{mlegal}</nav>
+<details class="langs"><summary><span class="vh">Choose language: </span>{e(c["lang_name"])}</summary><ul>{langs}</ul></details>
+</div>
+</header>
+{BAR_END}"""
 
 
 def hero(c):
@@ -416,6 +441,10 @@ def outputs():
         sm.append("</url>")
     sm.append("</urlset>\n")
     files["sitemap.xml"] = "\n".join(sm)
+    for page in LEGAL:
+        text = open(os.path.join(ROOT, page), encoding="utf-8").read()
+        a, b = text.index(BAR_START), text.index(BAR_END) + len(BAR_END)
+        files[page] = text[:a] + legal_bar(page) + text[b:]
     return files
 
 

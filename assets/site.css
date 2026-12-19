@@ -1,4 +1,4 @@
-/* horosa.org — home pages. Legal pages use /style.css. */
+/* horosa.org — home pages. The top bar is in bar.css (shared with the policy pages, which use /style.css). */
 :root {
   --lacquer: #16130f;
   --lacquer-2: #1f1b15;
@@ -63,22 +63,6 @@ code { font: .88em/1.5 var(--mono); overflow-wrap: anywhere; }
 .skip { position: absolute; left: 1rem; top: -5rem; z-index: 20; padding: .5rem .9rem; background: var(--bone); color: var(--ink); }
 .skip:focus { top: 1rem; }
 
-/* ---------- top bar ---------- */
-.bar { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--lacquer) 88%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); color: var(--bone); border-bottom: 1px solid var(--rule-dark); }
-.bar .wrap { display: flex; align-items: center; gap: 1.5rem; min-height: 3.6rem; }
-.brand { display: flex; align-items: center; gap: .6rem; text-decoration: none; font: 600 1.05rem/1 var(--song); letter-spacing: .08em; }
-.brand img { width: 26px; height: 26px; }
-.brand span { font: 1rem/1 var(--book); letter-spacing: 0; color: var(--ash); }
-.bar nav { display: flex; gap: 1.4rem; margin-left: auto; font-size: .92rem; }
-.bar nav a { text-decoration: none; color: var(--ash); }
-.bar nav a:hover { color: var(--gilt); }
-.langs { position: relative; }
-.langs summary { list-style: none; cursor: pointer; padding: .3rem .7rem; border: 1px solid var(--rule-dark); border-radius: 999px; font-size: .85rem; color: var(--bone); }
-.langs summary::-webkit-details-marker { display: none; }
-.langs ul { position: absolute; right: 0; top: calc(100% + .5rem); margin: 0; padding: .4rem; list-style: none; background: var(--lacquer-2); border: 1px solid var(--rule-dark); border-radius: 10px; min-width: 9rem; box-shadow: 0 18px 40px rgba(0,0,0,.4); }
-.langs li a { display: block; padding: .4rem .7rem; border-radius: 6px; text-decoration: none; font-size: .9rem; }
-.langs li a:hover, .langs li a[aria-current] { background: var(--lacquer-3); color: var(--gilt); }
-@media (max-width: 880px) { .bar nav { display: none; } .langs { margin-left: auto; } }
 
 .hint { background: var(--lacquer-3); color: var(--bone); font-size: .88rem; }
 .hint .wrap { display: flex; gap: 1rem; align-items: center; min-height: 2.6rem; }
@@ -292,9 +276,6 @@ h3 { margin: 0 0 .5rem; font: 600 1.15rem/1.45 var(--display); }
 .shot:focus-visible { outline-offset: 6px; }
 
 /* ---------- ChatGPT / Codex plugin ---------- */
-.bar nav .legal { display: flex; gap: 1.1rem; padding-left: 1.2rem; border-left: 1px solid var(--rule-dark); }
-.bar nav .legal a { font-size: .85rem; }
-@media (max-width: 1240px) { .bar nav .legal { display: none; } }
 .plug-top { display: grid; grid-template-columns: minmax(0, 1fr) 19rem; gap: clamp(2rem, 5vw, 4.5rem); align-items: start; margin-bottom: clamp(2.5rem, 5vw, 3.5rem); }
 .plug-top .head { margin-bottom: 0; }
 .facts { display: flex; flex-wrap: wrap; gap: .4rem; margin: 1.2rem 0 0; padding: 0; list-style: none; }
@@ -339,13 +320,3 @@ h3 { margin: 0 0 .5rem; font: 600 1.15rem/1.45 var(--display); }
 }
 @media print { .plug .go, .docs { break-inside: avoid; } }
 
-/* phone: the plugin and policy links stay one tap away */
-.bar .mnav { display: none; }
-@media (max-width: 880px) {
-  .bar .wrap { flex-wrap: wrap; row-gap: .1rem; min-height: 0; padding-top: .55rem; }
-  .bar .langs { margin-block: -.1rem; }
-  .bar .mnav { display: flex; order: 3; flex-basis: 100%; gap: 1.1rem; overflow-x: auto; padding: .1rem 0 .55rem; font-size: .84rem; scrollbar-width: none; }
-  .bar .mnav a { flex: none; color: var(--ash); text-decoration: none; }
-  .bar .mnav a:first-child { color: var(--gilt); }
-  html { scroll-padding-top: 5.6rem; }
-}
