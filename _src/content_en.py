@@ -1,0 +1,303 @@
+from links import *
+
+TERMS_ZH = ["春分","清明","谷雨","立夏","小满","芒种","夏至","小暑","大暑","立秋","处暑","白露","秋分","寒露","霜降","立冬","小雪","大雪","冬至","小寒","大寒","立春","雨水","惊蛰"]
+TERMS_EN = ["Spring Equinox","Clear and Bright","Grain Rain","Start of Summer","Grain Buds","Grain in Ear","Summer Solstice","Minor Heat","Major Heat","Start of Autumn","End of Heat","White Dew","Autumn Equinox","Cold Dew","Frost’s Descent","Start of Winter","Minor Snow","Major Snow","Winter Solstice","Minor Cold","Major Cold","Start of Spring","Rain Water","Awakening of Insects"]
+
+C = {
+    "lang": "en", "html_lang": "en", "path": "/", "locale": "en-US", "og_locale": "en_US",
+    "shots": "en", "lang_name": "English",
+    "title": "Horosa (星阙) · Desktop workstation for astrology, Bazi, Zi Wei Dou Shu, Qimen Dunjia and Da Liuren",
+    "description": "Horosa is a free, open-source desktop workstation for Western and Chinese divination arts: astrology with primary directions, Bazi, Zi Wei Dou Shu, Qizheng Siyu, Vedic astrology, Qimen Dunjia, Da Liuren, Taiyi, Liuyao, feng shui and more. 26 techniques, 60+ schools, offline charts, 186 classical texts and AI analysis. For Mac, Windows and Linux. Also available as the Horosa 星阙 plugin for ChatGPT and Codex.",
+    "skip": "Skip to content",
+    "nav": [("#chatgpt", "ChatGPT plugin"), ("#tour", "Screenshots"), ("#features", "Features"), ("#ai", "AI"), ("#download", "Download"), ("#faq", "FAQ")],
+    "brand": "星阙",
+    "hero": {
+        "h1": "星阙", "name": "Horosa",
+        "tagline": "Western and Chinese divination,|on one desk",
+        "lede": "Astrology, Bazi, Ziwei, Qizheng Siyu, Vedic astrology, Qimen, Liuren, Taiyi, Liuyao, feng shui and more: 26 techniques and over 60 schools. Cast and time charts offline, check the classics, then hand the whole chart to AI. Free and open source.",
+        "primary": ("Download for Mac", "macOS 12+ · Apple Silicon · offline installer", MAC_PKG),
+        "secondary": ("Windows · Linux", "and Apple Watch", "#download"),
+        "chatgpt": "Rather not install? Use it in ChatGPT",
+    },
+    "plugin": {
+        "h2": "Horosa 星阙 in ChatGPT and Codex",
+        "p": "A free plugin that computes traditional astrology and divination charts with open-source engines: Western natal and predictive charts, Indian astrology, the seven-luminaries chart, BaZi, Zi Wei Dou Shu, Qi Men Dun Jia, Da Liu Ren, Jinkou Jue, Taiyi Shenshu, Heluo Lishu, Liu Yao, Xiao Liu Ren, Lingqi Jing, tarot, and Chinese calendar conversions.",
+        "facts": ["Free · no sign-up", "Anonymous · read-only · nothing written to disk", "29 tools", "AGPL-3.0-only"],
+        "open": "Open Horosa 星阙 in ChatGPT",
+        "docs_h": "Policies and contact",
+        "docs": [("Privacy policy", "/privacy"), ("Terms of service", "/terms"), ("Support", "/support"),
+                 ("Service status", STATUS), ("Service source code", SERVICE), ("Engine source code (Horosa Skill)", SKILL),
+                 (MAIL, f"mailto:{MAIL}")],
+        "points": [
+            {"h3": "How to use it", "p": [f'Open <a href="{CHATGPT}">Horosa 星阙</a> in the ChatGPT plugin directory, add it, then ask for a chart in any conversation, for example “Cast my natal chart. I will give you my birth date, time and city.” Free, no sign-up.'],
+             "ul": ["Cast my natal chart. I will give you my birth date, time and city.", "排一个八字，我来提供出生日期、时间和城市。", "What is today’s Chinese lunar date and day pillar?"]},
+            {"h3": "What it does", "p": ["Each technique is a separate read-only tool. You provide the date, time and timezone of the birth or event and, where the technique uses one, its city-level place; the engine returns its computed sections and a technique card listing the settings used.",
+                                         "Before a calculation that depends on settings (house system, zodiac, time convention, school), the assistant asks you once about all of them, offering the documented defaults. A place lookup turns a city name into coordinates and the timezone offset in force on the date."]},
+            {"h3": "What it does not do", "ul": ['Inputs and results are never written to disk, a database or logs (in-memory cache for at most 24 hours); no accounts, no sign-in. See the <a href="/privacy">privacy policy</a>.',
+                                                "No lifespan, illness or death readings; no medical, legal or financial advice.",
+                                                "Results are cultural and entertainment references."]},
+            {"h3": "Source", "p": [f'This service and its engines are published under AGPL-3.0-only: <a href="{SERVICE}">service source</a>, <a href="{SKILL}">Horosa Skill engines</a>.',
+                                   f'MCP endpoint for Codex: <code>{MCP_URL}</code>. Health check: <a href="{STATUS}">{STATUS.replace("https://", "")}</a>; a response of <code>{{"ok": true}}</code> means the service is online.']},
+            {"h3": "Desktop app", "p": [f'Horosa (星阙) also has a desktop app that runs on your own computer; it is a separate program from this plugin, and the privacy policy on this site covers the plugin service and this website, not the desktop app: <a href="{WIN_REL}">download for Windows</a>, <a href="{MAC_REL}">download for Mac</a>.']},
+            {"h3": "Apple Watch app", "p": [f'Horosa (星阙) also has an Apple Watch app that computes the almanac, BaZi, Da Liu Ren, Qi Men Dun Jia and Liu Yao offline on the watch, with no iPhone needed. It is a separate program from this plugin and has its own <a href="{WATCH_PRIVACY_EN}">privacy policy</a>: <a href="{WATCH}">get it on the App Store</a> (not yet available in mainland China).']},
+        ],
+        "tools_h": "The 29 tools",
+        "tools_p": 'Every tool also accepts the confirmation flags <code>agent_confirmed_settings</code> and <code>defaults_accepted</code> and an optional confirmation note, <code>clarification_notes</code>. The service rejects any field not listed, including names and GPS coordinates. The <a href="/privacy">privacy policy</a> lists the exact fields of every tool.',
+        "cols": ("Tool", "What it computes", "Place input"),
+        "groups": {"west": "Western and Indian astrology", "cn": "Chinese arts, tarot and calendar", "help": "Helpers"},
+        "samples_h": "Sample requests with checked answers",
+        "samples_p": "Values below were checked against the Horosa engines with default settings.",
+        "samples": [
+            ("Natal chart for January 1, 2000, 12:00 noon in London. Defaults are fine.", "Sun 10°22′ Capricorn, Moon 13°19′ Scorpio, Ascendant about 24° Aries."),
+            ("Can you do my birth chart? I was born June 15, 1990 at 2:30 pm in Shanghai.", "China was on summer time that day, so the offset is UTC+9. Sun 23°52′ Gemini."),
+            ("帮我排个八字：1990年6月15日下午2点半，上海出生，男。", "Pillars 庚午 / 壬午 / 辛亥 / 乙未, using true solar time 13:35."),
+            ("紫微斗数排盘：1990年6月15日14:30，上海，男。默认设置。", "Life palace 丁亥 with 巨门; five-element bureau 土五局."),
+            ("What’s the Chinese lunar date for January 1, 2000?", "1999, 11th month (冬月), 25th day."),
+            ("今天（2026年12月18日）黄历宜忌是什么？", "冬月初十; 丙午年 庚子月 丙寅日; the avoid list includes 嫁娶 and 动土."),
+        ],
+    },
+    "dial": {
+        "label": "Today’s sky dial: the 24 solar terms, the zodiac, the twelve month branches and the Later Heaven trigrams",
+        "core": "中",
+        "terms": TERMS_ZH,
+        "termNames": [f"{en} ({zh})" for en, zh in zip(TERMS_EN, TERMS_ZH)],
+        "gua": ["Li", "Kun", "Dui", "Qian", "Kan", "Gen", "Zhen", "Xun"],
+        "phases": ["new moon", "waxing crescent", "first quarter", "waxing gibbous", "full moon", "waning gibbous", "last quarter", "waning crescent"],
+        "caption": "Today, {today}, the Sun is at <b>{lon}°</b> ecliptic longitude, in the solar term <b>{term}</b>. {when}. Moon phase: {phase}.",
+        "when": ["{next} begins today", "{next} begins tomorrow, {date}", "{next} begins on {date}, in {days} days"],
+        "peek": "{term}, {lon}°: {date}",
+        "note": "Computed in your browser. Nothing is sent anywhere. Dates are in your time zone.",
+    },
+    "ledger": [
+        ("26", "techniques and over 60 schools"),
+        ("38", "time keys for primary directions, each built from its definition"),
+        ("186", "classical texts, about 6.6 million characters, offline"),
+        ("59k", "celebrity charts for testing claims"),
+        ("0.0034″", "largest ephemeris difference from NASA JPL, 3002 BC to AD 3000"),
+    ],
+    "tour": {"h2": "One window for East and West", "p": "Real pages from the app, cast with sample charts. They follow your system’s light or dark mode.",
+             "order": ["astrology","bazi","ziwei","vedic","directions","sanshi","qimen","liuren","liuyao","planetarium","classics","almanac","navigation"],
+             "short": {"astrology":"Astrology","bazi":"Bazi","ziwei":"Ziwei","vedic":"Vedic","directions":"Directions","sanshi":"San Shi United","qimen":"Qimen","liuren":"Liuren","liuyao":"Liuyao","planetarium":"Planetarium","classics":"Classics","almanac":"Almanac","navigation":"Navigation"}},
+    "features": {
+        "h2": "Fate, Divination, Tools: everything inside",
+        "p": "The app’s navigation has these three groups. Open any item for details.",
+        "expand": "Expand all", "collapse": "Collapse all",
+        "groups": [
+            {"glyph": "命", "title": "Charts and forecasting", "mods": [
+                ("Astrology", "Tropical and sidereal natal charts with one-click school presets.", [
+                    "Presets for Brennan, Valens, Ptolemy, Dykes, Houlding and Zoller set zodiac, houses, bounds and triplicities together",
+                    "Tropical zodiac plus many sidereal ayanāṃśas (Indian, true-star, Western sidereal, Babylonian and more)",
+                    "Whole Sign, Alcabitius, Koch, Porphyry, Equal, Meridian, Sunshine, Pullen, APC and other house systems",
+                    "Classical parameters: sect, out-of-bounds, joys, lunar mansions, Thema Mundi, derived houses, eminence",
+                    "3D chart and astrocartography (ACG) with map point picking"]),
+                ("Forecasting hub", "Primary directions and more than 30 timing techniques in one place.", [
+                    "15+ direction methods; in zodiaco, in mundo and field plane; direct, converse or both",
+                    "38 time keys: Ptolemy, Naibod, Cardano, true solar arc, Kepler, Brahe and more",
+                    "Settings with no effect in the current combination are greyed out with the reason",
+                    "Solar arc, Firdaria, profections, solar and lunar returns, zodiacal releasing, decennials, secondary progressions",
+                    "Rarer methods too: evolutive directions (Néroman), the direction figure (Bezza), diurnal profections (Jay), the double zodiac (Michon)"]),
+                ("Bazi (Four Pillars)", "Seven interpretive schools; luck periods linked layer by layer.", [
+                    "Classic synthesis, support-restrain, pattern, seasonal adjustment, disease-remedy, blind school, Nayin classical",
+                    "Patterns, three schools of useful god, monthly commander, full Shensha, blind-school structure",
+                    "Major luck, annual, monthly, daily, hourly and minor luck; Shensha follow the chosen period",
+                    "Choices for the life palace, latitude-adjusted solar terms and how birth time meets a term boundary"]),
+                ("Ziwei Doushu", "Six Sihua schools, with a switch at every point where traditions differ.", [
+                    "Common Feixing, Quanshu, Zhongzhou, Northern, Feixing school and Tou school",
+                    "Switches for major-limit span, Tianma, late Zi hour, leap month, Huo / Ling and more",
+                    "Heaven, Earth and Human plates; patterns with verdicts, sources and breaking conditions",
+                    "Major limit down to the hour, with up to three layers of Sihua"]),
+                ("Qizheng Siyu", "The 28-mansion system with the seven governors and four remainders, on two engines.", [
+                    "True sidereal, classical tables or equatorial tropical mansion degrees",
+                    "Dignities, transformations, true and mean nodes, true and mean Yuebei",
+                    "Dongwei and Yumao major limits; natal and annual Shensha; three plate views"]),
+                ("Vedic astrology", "North, South and East Indian styles; D1 to D60 divisional charts.", [
+                    "Vimshottari, Yogini, Ashtottari and KP dashas down to the third level",
+                    "Yoga detection, 27 nakshatras, Shadbala, Ashtakavarga, Vimsopaka",
+                    "KP, Tajika, Argala, Gochara; Muhurta and Choghadia electional timing"]),
+                ("Auxiliary charts", "Hamburg-school dials, the Hellenistic thirteen-division chart, horary and elections.", [
+                    "90° / 45° dials, midpoint trees, formula solving, trans-Neptunian points, cosmogram",
+                    "Twelfth-parts, harmonic and Draconic charts, relocation, mundane charts",
+                    "Horary charts in five schools; electional charts"]),
+                ("Relationship charts", "Two people on one surface.", [
+                    "Comparison, composite, synastry, time-space midpoint and Marks charts",
+                    "Bi-directional aspects, midpoints and antiscia, with quantitative scoring"]),
+                ("Shenshu and more", "Number arts (Shenshu) and Qin Xing star-animal methods.", [
+                    "Shaozi and Tieban Shenshu, Guigu Fendingjing, Beiji and Nanji Shenshu, Chunzi Shu, Shaozi Canping Shu, Heluo Lishu",
+                    "Yanqin, Wanhua Xianqin, Cetian Feixing"]),
+            ]},
+            {"glyph": "卜", "title": "The Yi and the Three Arts", "mods": [
+                ("San Shi United", "Taiyi, Liuren and Qimen from one input, on one screen.", [
+                    "The four lessons and three transmissions set inside the nine-palace plate",
+                    "Same results and same options as each standalone page"]),
+                ("Qimen Dunjia", "Plate-setting methods and styles of the major schools.", [
+                    "Intercalation, split-and-supplement, Maoshan, no-leap, yin plate by number",
+                    "Rotating, flying or hybrid plates; hour, day, month and year formulae",
+                    "Useful-god selection, eight-palace panel, void and post-horse, duty envoy"]),
+                ("Da Liuren", "Four lessons, three transmissions and the 64 lesson classics.", [
+                    "Five noble-person methods, three monthly-general schools, three day/night divisions",
+                    "Major patterns, minor situations and a 64-lesson Bi Fa library, plus a Qizheng sub-page"]),
+                ("Liuyao", "Six school presets and five ways to cast.", [
+                    "General, Zengshan Buyi, Bushi Zhengzong, Yiyin, Shao Weihua’s new school, blind school, or custom",
+                    "Coins, yarrow stalks, time, numbers or manual entry",
+                    "Original, nuclear, changed, inverse and reversed hexagrams, with Shi-Ying, six relations and six beasts line by line"]),
+                ("Taiyi Shenshu", "Hour, year, month, day and minute reckoning.", [
+                    "Several classical accumulated-year constants; host and guest reckonings; field allocation",
+                    "A school overlay layer; fate method with major and minor limits"]),
+                ("Feng Shui", "Two families, eight schools.", [
+                    "Floor-plan residential: Naqi plate method, Bagua residential method",
+                    "Compass Liqi: Bazhai, Xuankong Feixing, Sanhe water method, Jinsuo Yuguan, Qiankun Guobao, Zibai",
+                    "Advanced Xuankong: replacement trigrams, city gate, seven-star robbery, annual and monthly stars"]),
+                ("Jinkou Jue", "Several schools.", [
+                    "Noble-person systems, monthly-general replacement, plate styles",
+                    "Five and three movements, four-position relations, useful gods, Shensha, timing"]),
+                ("Geomancy and tarot", "Western divination too.", [
+                    "Geomantic shield chart with sixteen figures in seven schools, including Arabic sand divination, Sikidy and Hakata",
+                    "Tarot with many decks (BOTA, Wirth, Etteilla, Lenormand, Kipper, Sibilla, Visconti, Minchiate…) and spreads"]),
+                ("More divination", "The solar-term chart and smaller arts.", [
+                    "Solstices and equinoxes chart, mansion divination, Tongshe, Huangji Jingshi, Wuzhao, Taixuan, Jingjue, Shenyishu",
+                    "Feigong, Xiaochengtu (the Great Derivation), Xiao Liuren"]),
+            ]},
+            {"glyph": "工具", "title": "Workbenches", "mods": [
+                ("AI analysis", "Bring your own model and give it the whole chart.", [
+                    "OpenAI, Anthropic, Gemini, DeepSeek, Kimi, Zhipu, SiliconFlow, Groq, xAI, OpenRouter, local Ollama, or any compatible endpoint",
+                    "Thinking levels from off to max; vision models detected automatically",
+                    "Mount every technique’s chart in one click; a materials library with retrieval (RAG)",
+                    "Export to md, html, json, csv, pdf and docx"]),
+                ("Classics", "186 works, about 1,700 fascicles, 6.6 million characters.", [
+                    "Each work lists author, period, completeness, base edition and text source",
+                    "Interlinear notes laid out as printed; page numbers link to the scanned original",
+                    "Highlights, notes, full-library search; citations carry paragraph number and source"]),
+                ("Verify", "Test a classical claim against the celebrity database.", [
+                    "Write a verdict as chart condition × life outcome; try 60 people, then run the full set",
+                    "Risk ratio with 95% interval, exact-test p-value, forest plot, a step-by-step evidence chain",
+                    "Claims are locked before the first full run; later edits are saved as new versions"]),
+                ("Celebrity database", "Tens of thousands of A / AA-rated birth records.", [
+                    "Offline search by keyword, sign, sex, birth year, rating and category",
+                    "Add any entry to your chart library and cast it on any page"]),
+                ("History of Chinese metaphysics", "Built on the Twenty-Four Histories and the Taiping Guangji.", [
+                    "Thousands of events and tens of thousands of celestial observations",
+                    "Historical map, relationship graph and timeline; cast any historical moment in one click"]),
+                ("Planetarium", "A real-time 3D sky. Pure astronomy.", [
+                    "The 28 mansions, three enclosures and the Dipper on their real stars; 88 constellations with IAU boundaries",
+                    "Horizon, equatorial, ecliptic and mansion grids",
+                    "Click for coordinates, measure angular distance, get rise, transit and set times"]),
+                ("Almanac and reference", "For daily use.", [
+                    "Lunar dates, the 24 solar terms, date selection, suitable and unsuitable activities",
+                    "Trigram imagery, the twelve chained palaces, Bazi rule lookups, a true-solar-time calculator"]),
+                ("Across the app", "Command palette and local storage.", [
+                    "⌘K (Ctrl+K on Windows and Linux) opens a command palette that reaches every page and action",
+                    "Charts and cases are stored locally with JSON import and export",
+                    "Labelled icon buttons, text descriptions for charts, full keyboard use"]),
+            ]},
+        ],
+    },
+    "depth": {
+        "h2": "Down to every school and convention",
+        "p": "Traditions compute the same chart differently. Horosa doesn’t pick a side: it builds each school’s rules so you can switch and compare.",
+        "points": [
+            {"h3": "Switch schools in one click", "p": ["Change the school and the whole chart is recomputed by that school’s rules, not just relabelled."],
+             "chips": ["6 astrology presets", "7 Bazi schools", "6 Ziwei Sihua schools", "6 Liuyao schools", "8 feng shui schools", "7 geomancy schools", "5 Qimen methods"]},
+            {"h3": "Primary directions, done properly", "p": ["Over 15 direction methods, three direction types and 38 time keys, each implemented from its original definition. Where two readings genuinely differ, both an improved and a classic version are offered."],
+             "chips": ["Ptolemy semi-arc", "Placidus", "Regiomontanus", "Campanus", "Naibod", "true solar arc"]},
+            {"h3": "San Shi United", "p": ["Taiyi, Liuren and Qimen cast from one input on one screen, with the same results as their standalone pages."]},
+            {"h3": "Ephemeris accuracy", "p": ["From 3002 BC to AD 3000, the ephemeris itself differs from NASA JPL Horizons by at most 0.0034 arcseconds for ten bodies; apparent positions as shown on the chart (1900–2100) differ by at most 0.25 arcseconds.", "Lunar month starts and solar terms for 1901–2100 were checked day by day against the Hong Kong Observatory’s tables; each of the 8 dates that differ has a stated cause."],
+             "link": ("Read the accuracy report (Chinese)", ACCURACY)},
+        ],
+    },
+    "study": {
+        "h2": "More than charts",
+        "p": "Read the classics, look up history and test claims with data, all in the same app and linked to each other.",
+        "points": [
+            {"h3": "Classics", "p": ["An offline library of 186 classical works. Send a passage to AI analysis as a cited reference, or send a verdict straight to Verify."]},
+            {"h3": "Verify", "p": ["Turn a verdict into a testable claim and run it against the built-in celebrity database, with a risk ratio, 95% interval and p-value. Criteria are locked before you see results."]},
+            {"h3": "Celebrity database", "p": ["Tens of thousands of A / AA-rated birth records, searchable offline and castable in one click."]},
+            {"h3": "History", "p": ["Figures, stories, lineages and celestial records through Chinese history, on a map and timeline; cast any historical moment and check the original text."]},
+            {"h3": "Planetarium", "p": ["A real-time 3D sky with Chinese asterisms and Western constellations on their real stars; measure and get rise and set times."]},
+            {"h3": "Almanac", "p": ["Lunar dates, solar terms, day pillars, suitable activities and Tong Shu date selection, month by month."]},
+        ],
+    },
+    "ai": {
+        "h2": "AI that reads the chart instead of guessing",
+        "p": "The model receives the full computed chart data instead of inventing it. You can also go the other way and let your own AI call Horosa.",
+        "left": {"h3": "AI inside the app", "items": [
+            ("Your own model", "OpenAI, Anthropic, Gemini, DeepSeek, Kimi, Zhipu, local Ollama and others, or any OpenAI-compatible endpoint. Keys stay on your computer."),
+            ("Mount every technique", "Hand the current chart or case to AI in one click, choosing which techniques and sections to include."),
+            ("Agent actions", "With Agent Actions on, the assistant switches pages, changes options and casts charts when you ask; anything that replaces what you see asks first. Deleting, keys, import / export and updates stay with you."),
+            ("Export", "md, html, json, csv, pdf and docx."),
+        ]},
+        "right": {"h3": "Let your AI use Horosa", "items": [
+            ("External agent connection", "Claude, Cursor, Codex and others call the desktop app’s tools over MCP or REST."),
+            ("Headless mode", "No window needed: command line, MCP and REST, plus batch casting for validation."),
+            ("Horosa Skill", "119 techniques as a local MCP server and CLI that works offline."),
+        ],
+            "term": '<span class="c"># the skill: teaches your agent how to call Horosa</span>\n<span class="p">$ </span>npx skills add Horace-Maxwell/horosa-skill\n\n<span class="c"># the local offline runtime, served over MCP</span>\n<span class="p">$ </span>uvx horosa-skill install\n<span class="p">$ </span>uvx horosa-skill serve --transport stdio\n\n<span class="c"># remote MCP, nothing to install</span>\nhttps://mcp.horosa.org/mcp',
+            "plugin": {"h3": "ChatGPT plugin", "p": "Add Horosa 星阙 in ChatGPT, then ask for a chart in any conversation. Free, no sign-up.",
+                       "ul": ["Inputs and results are never written to disk, a database or logs (in-memory cache for at most 24 hours).", "No lifespan, illness or death readings; no medical, legal or financial advice."],
+                       "btn": ("Open in ChatGPT", CHATGPT)},
+            "links": [("Horosa Skill source", SKILL), ("Headless mode guide", HEADLESS)],
+        },
+    },
+    "trust": {
+        "h2": "Runs on your own computer",
+        "p": "",
+        "points": [
+            {"h3": "Offline", "p": ["The Mac and Windows installers include the ephemerides, classics and celebrity database (the Linux app downloads about 650 MB of components on first launch). Casting, timing and reading need no network; only AI analysis, update checks and the optional online map picker do."]},
+            {"h3": "Your data stays local", "p": ["Charts and cases are saved on your computer, with JSON import and export. Updates replace the program, not your data."]},
+            {"h3": "Signed, with incremental updates", "p": ["The Mac installer is Developer ID signed and notarized by Apple. On Mac and Windows, in-app updates download only what changed and verify it before swapping it in; if anything fails, nothing changes."]},
+            {"h3": "Open source", "p": ["Published under AGPL-3.0, with the app’s source code on GitHub."]},
+            {"h3": "Three interface languages", "p": ["Simplified Chinese, Traditional Chinese and English. English terms follow each art’s English-language literature; quotations from the classics stay in the original."]},
+            {"h3": "Accessible", "p": ["Labelled icon buttons, text descriptions for charts and canvases, a body list for the planetarium, and full keyboard use."]},
+        ],
+    },
+    "download": {
+        "h2": "Download",
+        "p": "Everything here is free.",
+        "cards": [
+            {"h3": "macOS", "main": True, "req": "macOS 12 or later · Apple Silicon",
+             "p": "Offline installer with the complete runtime inside. No Python or Java to install.",
+             "links": [("Download .pkg", MAC_PKG, True), ("All releases", f"{MAC_REPO}/releases", False)]},
+            {"h3": "Windows", "req": "Windows 10 / 11 · x64",
+             "p": "The same workstation for Windows, as an offline installer.",
+             "links": [("Get it", WIN_REL, True)]},
+            {"h3": "Linux", "tag": "Beta", "req": "x64 / arm64 · glibc 2.35+ · WebKitGTK 4.1",
+             "p": "AppImage, deb and rpm packages; about 650 MB of components download on first launch.",
+             "links": [("Get it", LINUX_REL, True)]},
+            {"h3": "Apple Watch", "req": "watchOS · no iPhone needed",
+             "p": "Almanac, Bazi, Da Liuren, Qimen and Liuyao computed offline on the watch. Not yet available in mainland China.",
+             "links": [("App Store", WATCH, True), ("Privacy", WATCH_PRIVACY.replace("/privacy", "/en/privacy"), False)]},
+            {"h3": "ChatGPT", "req": "Nothing to install · no sign-up",
+             "p": "Cast charts right in the conversation. A separate program from the desktop app.",
+             "links": [("Open the plugin", CHATGPT, True), ("Privacy policy", "/privacy", False)]},
+            {"h3": "AI agents", "req": "Claude Code · Codex · Cursor and more",
+             "p": "Horosa Skill: 119 techniques as a local MCP server and CLI.",
+             "links": [("View on GitHub", SKILL, True)]},
+        ],
+    },
+    "faq": {"h2": "Questions", "items": [
+        ("Does Horosa cost anything?", "No. It is free and open source under AGPL-3.0. AI analysis uses the model service you configure, which bills you directly; a local Ollama model costs nothing."),
+        ("Does it need the internet?", "Charts, timing, the classics and the celebrity database all work offline. Only AI analysis (except local models), update checks and the online map picker, which loads only after you agree, go online."),
+        ("Does it run on Intel Macs?", "Not at the moment. The Mac version needs Apple Silicon and macOS 12 or later. Windows and Linux have their own versions."),
+        ("Is there an English interface?", "Yes. Choose English under Settings in the page header: pages, chart labels, the help manual, the system menu and the app’s windows switch to English. Quotations from the classics stay in Chinese."),
+        ("Will updates delete my charts?", "No. Updates replace the program and runtime; your saved charts and cases are untouched."),
+        ("How is the desktop app related to the ChatGPT plugin?", "They are separate programs. The plugin is a set of online, read-only calculation tools; this site’s privacy policy covers the plugin service and this website. The desktop app runs on your own computer, and its privacy and network notes are in docs/legal in its source repository."),
+        ("How accurate is it?", "Planetary positions were compared with NASA JPL and lunar dates and solar terms with the Hong Kong Observatory, and the results are published in the accuracy report. Where schools disagree, you can switch between them in the app."),
+    ]},
+    "credits": {"h2": "Lineage and thanks", "paras": [
+        "Horosa was originally created by 郑大哥, with 荀爽-Herakleios contributing to the design, and they released the related app and web versions so others could study and extend them. This desktop edition continues on the system, divination workflows and spirit of open sharing they established: desktop delivery, runtime packaging, feature integration and refinement.",
+        f'Special thanks to <a href="{KENTANG}">kentang2017</a> for long-running, openly shared Python projects on traditional Chinese divination; Horosa integrates or adapts several of their engines. Thanks also to everyone who keeps testing, reporting and fixing things.',
+    ]},
+    "footer": {
+        "about": "Horosa (星阙): a desktop workstation for Western and Chinese divination arts.",
+        "fine": "This site sets no cookies and runs no analytics or third-party scripts; for its host GitHub’s access logs, see the <a href=\"/privacy\">privacy policy</a>.",
+        "cols": [
+            ("Products", [("Mac", MAC_REL), ("Windows", WIN_REL), ("Linux", LINUX_REL), ("Apple Watch", WATCH), ("ChatGPT plugin", CHATGPT), ("Horosa Skill", SKILL)]),
+            ("Resources", [("Source code", MAC_REPO), ("Accuracy report", ACCURACY), ("Headless mode", HEADLESS), ("Plugin service source", SERVICE), ("Discussions", DISCUSS)]),
+            ("Support", [("Contact", "/support"), ("Privacy policy", "/privacy"), ("Terms of service", "/terms"), ("Service status", STATUS), ("Email", f"mailto:{MAIL}")]),
+        ],
+    },
+    "ui": {"mlegal": ["Privacy", "Terms", "Support"], "expandAll": "Expand all", "collapseAll": "Collapse all", "close": "Close", "langs": "Choose language", "nav": "On this page",
+           "ledger": "Highlights", "commands": "Example install commands", "hint": "", "hint_self": "This page is available in English",
+           "mobile": {"label": "See all platforms", "note": "Mac · Windows · Linux · Apple Watch", "href": "#download"},
+           "dl": {"win": {"label": "Download for Windows", "note": "Windows 10 / 11 · x64", "href": WIN_REL},
+                  "linux": {"label": "Download for Linux", "note": "AppImage · deb · rpm (beta)", "href": LINUX_REL}}},
+}

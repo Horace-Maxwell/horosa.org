@@ -1,0 +1,266 @@
+{
+ "hans": {
+  "astrology": {
+   "dir": "hans",
+   "title": "占星（西方本命盘）",
+   "caption": "左栏时间地点与流派预设，中栏星盘，右栏信息 / 相位 / 行星 / 古典 / 可能性 / 格局页签；格局速览列出命主星、三围、互容与接纳。"
+  },
+  "bazi": {
+   "dir": "hans",
+   "title": "八字",
+   "caption": "简 / 细 / 古法三盘，十神、藏干与神煞，五行力量、格局用神；大运、流年、流月、流日逐层联动。"
+  },
+  "ziwei": {
+   "dir": "hans",
+   "title": "紫微斗数",
+   "caption": "十二宫命盘与四化飞线；右栏基本信息、四柱与行运大限，另有运限、格局、资料参考页签。"
+  },
+  "vedic": {
+   "dir": "hans",
+   "title": "印度占星（吠陀）",
+   "caption": "南印 / 北印 / 东印盘式，D1–D60 分盘，Vimshottari 等大运逐层展开，分盘、大运、八分、KP 等页签。"
+  },
+  "directions": {
+   "dir": "hans",
+   "title": "星运 · 主限法",
+   "caption": "方法、弧法、宫制、时间键、顺逆一排设定，逐条列出推运的年龄与日期；右侧一列直达其余三十多种推运法。"
+  },
+  "planetarium": {
+   "dir": "hans",
+   "title": "天文馆",
+   "caption": "地表观测 / 天球外观双模，实时星空、黄赤交角与恒星时；点选天体读坐标与出没、中天时刻。"
+  },
+  "sanshi": {
+   "dir": "hans",
+   "title": "三式合一",
+   "caption": "太乙、六壬、遁甲同屏：四课三传嵌在九宫盘中宫，概览 / 太乙 / 六壬 / 遁甲 / 紫微四化页签。"
+  },
+  "qimen": {
+   "dir": "hans",
+   "title": "奇门遁甲",
+   "caption": "时家转盘置闰，九宫星 / 门 / 神 / 干，击刑、入墓、门迫、空亡、驿马标在盘上；概览 / 神煞 / 八宫 / 化解 / 用神页签。"
+  },
+  "liuren": {
+   "dir": "hans",
+   "title": "大六壬",
+   "caption": "天地盘、四课三传与十二天将；右栏格局、毕法、参考、占断等页签。"
+  },
+  "liuyao": {
+   "dir": "hans",
+   "title": "六爻纳甲",
+   "caption": "时间、数字、铜钱、手动起卦，本卦 / 之卦 / 伏神，世应、六亲、六兽逐爻排列；装卦、断诀、占类、卦辞页签。"
+  },
+  "classics": {
+   "dir": "hans",
+   "title": "典籍",
+   "caption": "186 种术数古籍的离线书库，按门类浏览，每部标朝代、作者、完整度与底本；可按书名或正文全库检索。"
+  },
+  "almanac": {
+   "dir": "hans",
+   "title": "黄历",
+   "caption": "月历网格标农历、节气与日干支，另有老黄历、通书择日、日子馆页签。"
+  },
+  "navigation": {
+   "title": "导航弹层",
+   "caption": "导航弹层——命盘与推运、易与三式、工具工作台三组归类，支持搜索与最近使用。"
+  }
+ },
+ "hant": {
+  "astrology": {
+   "dir": "hant",
+   "title": "占星（西方本命盤）",
+   "caption": "左欄時間地點與流派預設，中欄星盤，右欄信息 / 相位 / 行星 / 古典 / 可能性 / 格局頁籤；格局速覽列出命主星、三圍、互容與接納。"
+  },
+  "bazi": {
+   "dir": "hant",
+   "title": "八字",
+   "caption": "簡 / 細 / 古法三盤，十神、藏干與神煞，五行力量、格局用神；大運、流年、流月、流日逐層聯動。"
+  },
+  "ziwei": {
+   "dir": "hant",
+   "title": "紫微斗數",
+   "caption": "十二宮命盤與四化飛線；右欄基本信息、四柱與行運大限，另有運限、格局、資料參考頁籤。"
+  },
+  "vedic": {
+   "dir": "hant",
+   "title": "印度占星（吠陀）",
+   "caption": "南印 / 北印 / 東印盤式，D1–D60 分盤，Vimshottari 等大運逐層展開，分盤、大運、八分、KP 等頁籤。"
+  },
+  "directions": {
+   "dir": "hant",
+   "title": "星運 · 主限法",
+   "caption": "方法、弧法、宮制、時間鍵、順逆一排設定，逐條列出推運的年齡與日期；右側一列直達其餘三十多種推運法。"
+  },
+  "planetarium": {
+   "dir": "hant",
+   "title": "天文館",
+   "caption": "地表觀測 / 天球外觀雙模，即時星空、黃赤交角與恆星時；點選天體讀座標與出沒、中天時刻。"
+  },
+  "sanshi": {
+   "dir": "hant",
+   "title": "三式合一",
+   "caption": "太乙、六壬、遁甲同一畫面：四課三傳嵌在九宮盤中宮，概覽 / 太乙 / 六壬 / 遁甲 / 紫微四化頁籤。"
+  },
+  "qimen": {
+   "dir": "hant",
+   "title": "奇門遁甲",
+   "caption": "時家轉盤置閏，九宮星 / 門 / 神 / 干，擊刑、入墓、門迫、空亡、驛馬標在盤上；概覽 / 神煞 / 八宮 / 化解 / 用神頁籤。"
+  },
+  "liuren": {
+   "dir": "hant",
+   "title": "大六壬",
+   "caption": "天地盤、四課三傳與十二天將；右欄格局、畢法、參考、占斷等頁籤。"
+  },
+  "liuyao": {
+   "dir": "hant",
+   "title": "六爻納甲",
+   "caption": "時間、數字、銅錢、手動起卦，本卦 / 之卦 / 伏神，世應、六親、六獸逐爻排列；裝卦、斷訣、占類、卦辭頁籤。"
+  },
+  "classics": {
+   "dir": "hant",
+   "title": "典籍",
+   "caption": "186 種術數古籍的離線書庫，按門類瀏覽，每部標朝代、作者、完整度與底本；可按書名或正文全庫檢索。"
+  },
+  "almanac": {
+   "dir": "hant",
+   "title": "黃曆",
+   "caption": "月曆網格標農曆、節氣與日干支，另有老黃曆、通書擇日、日子館頁籤。"
+  },
+  "navigation": {
+   "title": "導航彈層",
+   "caption": "導航彈層——命盤與推運、易與三式、工具工作臺三組歸類，支援搜尋與最近使用。"
+  }
+ },
+ "en": {
+  "astrology": {
+   "dir": "en",
+   "title": "Astrology (Western natal chart)",
+   "caption": "time, place and school presets on the left, the wheel in the centre, and Info / Aspects / Planets / Classical tabs on the right (more under ⋯), with a pattern overview of the chart ruler, mutual receptions and receptions."
+  },
+  "bazi": {
+   "dir": "en",
+   "title": "Bazi",
+   "caption": "simple / detailed / classical plates with ten gods and hidden stems, five-element strength, structure and useful god; major luck, annual, monthly and daily periods linked layer by layer."
+  },
+  "ziwei": {
+   "dir": "en",
+   "title": "Ziwei (Purple Star astrology)",
+   "caption": "the twelve-palace chart with Sihua flying lines; basic info, four pillars and major limits on the right, plus Periods, Patterns and Reference tabs."
+  },
+  "vedic": {
+   "dir": "en",
+   "title": "Vedic astrology (Jyotish)",
+   "caption": "the chart in South Indian style (North and East Indian styles and D1–D60 divisional charts can be chosen), Vimshottari and other dashas level by level, with Varga / Panchanga / Dasha / Planets tabs (more under ⋯)."
+  },
+  "directions": {
+   "dir": "en",
+   "title": "Forecasting · primary directions",
+   "caption": "method, arc, house system, time key and direct / converse in one toolbar; every direction listed with its age and date, and a right-hand column that reaches the 30-plus other timing techniques."
+  },
+  "planetarium": {
+   "dir": "en",
+   "title": "Planetarium",
+   "caption": "ground-observer and celestial-sphere modes, a real-time sky with obliquity and sidereal time, and a body list with altitude and azimuth; click a body for its coordinates and rise / transit / set times."
+  },
+  "sanshi": {
+   "dir": "en",
+   "title": "San Shi United",
+   "caption": "Taiyi, Liuren and Qimen on one screen: the four lessons and three transmissions set inside the nine-palace plate, with Overview / Taiyi / Liuren / Qimen / Ziwei Sihua tabs."
+  },
+  "qimen": {
+   "dir": "en",
+   "title": "Qimen Dunjia",
+   "caption": "the hour-based rotating plate with intercalation; stars, doors, deities and stems in nine palaces; Overview / Shen Sha / Eight Palaces tabs on the right (more under ⋯)."
+  },
+  "liuren": {
+   "dir": "en",
+   "title": "Da Liuren",
+   "caption": "heaven and earth plates, four lessons, three transmissions and the twelve generals; Patterns / Info / Bi Fa / Reference tabs on the right (more under ⋯)."
+  },
+  "liuyao": {
+   "dir": "en",
+   "title": "Liuyao (Najia)",
+   "caption": "cast by time, yarrow stalks, at random or by hand, among other methods; original / changed / hidden hexagrams with Shi-Ying, six relations and six beasts line by line; Overview / Hexagram Setup / Judgment tabs (more under ⋯)."
+  },
+  "classics": {
+   "dir": "en",
+   "title": "Classics",
+   "caption": "an offline library of 186 classical works on the arts, browsed by discipline, each with its period, author, completeness and base edition, shown as covers or a catalogue; search by title or full text."
+  },
+  "almanac": {
+   "dir": "en",
+   "title": "Almanac",
+   "caption": "a month grid with lunar dates, solar terms and day pillars, with Lunar Calendar, Traditional Almanac, Tong Shu date selection and Date Studio tabs."
+  },
+  "navigation": {
+   "title": "Navigation overlay",
+   "caption": "Navigation overlay — Charts & Forecasting, Yi & San Shi, and Tools grouped together, with search and recents."
+  }
+ },
+ "ja": {
+  "astrology": {
+   "dir": "en",
+   "title": "西洋占星術（ネイタルチャート）",
+   "caption": "左に日時・場所と流派プリセット、中央にホロスコープ、右に情報・アスペクト・天体・古典のタブ(ほかは「⋯」の中)。チャートルーラー、ミューチュアル・レセプション、レセプションを一覧表示。"
+  },
+  "bazi": {
+   "dir": "en",
+   "title": "四柱推命（八字）",
+   "caption": "簡易・詳細・古法の三つの命式。通変星と蔵干、五行の強弱、格局と用神。大運・流年・流月・流日が層ごとに連動。"
+  },
+  "ziwei": {
+   "dir": "en",
+   "title": "紫微斗数",
+   "caption": "十二宮の命盤と四化の飛星線。右に基本情報・四柱・大限、さらに運限・格局・資料参照のタブ。"
+  },
+  "vedic": {
+   "dir": "en",
+   "title": "インド占星術（ジョーティシュ）",
+   "caption": "南インド式のチャート(北インド式・東インド式、D1〜D60 の分割図も選べます)、ヴィムショッタリなどのダシャーを階層ごとに展開。分割図・パンチャーンガ・ダシャー・天体のタブ(ほかは「⋯」の中)。"
+  },
+  "directions": {
+   "dir": "en",
+   "title": "推運 · プライマリー・ディレクション",
+   "caption": "方式、弧の算法、ハウス、タイムキー、順行・逆行を一列で設定。各ディレクションを年齢と日付で一覧し、右の列から 30 以上のほかの推運法へ移動。"
+  },
+  "planetarium": {
+   "dir": "en",
+   "title": "天文館",
+   "caption": "地上観測と天球外観の二つのモード。リアルタイムの空、黄道傾斜角、恒星時、高度と方位つきの天体リスト。天体をクリックすると座標と出没・南中の時刻を表示。"
+  },
+  "sanshi": {
+   "dir": "en",
+   "title": "三式合一",
+   "caption": "太乙・六壬・奇門を一画面に。九宮盤の中に四課三伝を組み込み、概要・太乙・六壬・奇門・紫微四化のタブ。"
+  },
+  "qimen": {
+   "dir": "en",
+   "title": "奇門遁甲",
+   "caption": "時家・転盤・置閏。九宮に九星・八門・八神・干を配置。右に概要・神殺・八宮のタブ(ほかは「⋯」の中)。"
+  },
+  "liuren": {
+   "dir": "en",
+   "title": "大六壬",
+   "caption": "天地盤、四課三伝、十二天将。右に格局・情報・畢法・参照のタブ(ほかは「⋯」の中)。"
+  },
+  "liuyao": {
+   "dir": "en",
+   "title": "六爻（納甲）",
+   "caption": "時間・筮竹・ランダム・手入力など複数の方法で立卦。本卦・之卦・伏神に世応・六親・六獣を爻ごとに配置。概要・装卦・断訣のタブ(ほかは「⋯」の中)。"
+  },
+  "classics": {
+   "dir": "en",
+   "title": "典籍",
+   "caption": "術数の古典 186 種を収めたオフライン書庫。分野別に閲覧でき、各書に時代・著者・完全度・底本を明記し、表紙一覧と目録で表示。書名でも本文でも検索できます。"
+  },
+  "almanac": {
+   "dir": "en",
+   "title": "暦（黄暦）",
+   "caption": "月表に旧暦・二十四節気・日干支を表示し、旧暦・老黄暦・通書択日・日取りスタジオのタブを備えます。"
+  },
+  "navigation": {
+   "title": "ナビゲーション",
+   "caption": "ナビゲーション — チャートと推運・易と三式・ツールの三つにまとめ、検索と最近使ったページに対応。"
+  }
+ }
+}

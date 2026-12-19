@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://horosa.org/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://horosa.org/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://horosa.org/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://horosa.org/zh-hant/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://horosa.org/ja/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://horosa.org/"/>
+</url>
+<url><loc>https://horosa.org/zh-hans/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://horosa.org/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://horosa.org/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://horosa.org/zh-hant/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://horosa.org/ja/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://horosa.org/"/>
+</url>
+<url><loc>https://horosa.org/zh-hant/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://horosa.org/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://horosa.org/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://horosa.org/zh-hant/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://horosa.org/ja/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://horosa.org/"/>
+</url>
+<url><loc>https://horosa.org/ja/</loc>
+<xhtml:link rel="alternate" hreflang="en" href="https://horosa.org/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hans" href="https://horosa.org/zh-hans/"/>
+<xhtml:link rel="alternate" hreflang="zh-Hant" href="https://horosa.org/zh-hant/"/>
+<xhtml:link rel="alternate" hreflang="ja" href="https://horosa.org/ja/"/>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://horosa.org/"/>
+</url>
+<url><loc>https://horosa.org/privacy</loc>
+</url>
+<url><loc>https://horosa.org/terms</loc>
+</url>
+<url><loc>https://horosa.org/support</loc>
+</url>
+</urlset>

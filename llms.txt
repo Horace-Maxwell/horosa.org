@@ -1,0 +1,31 @@
+# Horosa (星阙)
+
+> Horosa is a free, open-source (AGPL-3.0) desktop workstation for Western and Chinese divination arts: 26 techniques and over 60 schools, offline chart casting and timing, 186 classical texts, a celebrity birth-data database for testing claims, and AI analysis with the user's own model. It runs on macOS (Apple Silicon, macOS 12+), Windows 10/11 (x64) and Linux (beta), with an Apple Watch app, a ChatGPT plugin and an agent skill.
+
+Techniques include Western astrology (school presets, primary directions with 15+ methods and 38 time keys, 30+ other timing techniques), BaZi (Four Pillars), Zi Wei Dou Shu, Qizheng Siyu, Vedic astrology, Hamburg-school and Hellenistic charts, Qi Men Dun Jia, Da Liu Ren, Taiyi Shenshu, San Shi United, Liu Yao, feng shui (eight schools), Jinkou Jue, geomancy, tarot, an almanac and a 3D planetarium.
+
+## Pages
+- [Home (English)](https://horosa.org/)
+- [Home (Simplified Chinese)](https://horosa.org/zh-hans/)
+- [Home (Traditional Chinese)](https://horosa.org/zh-hant/)
+- [Home (Japanese)](https://horosa.org/ja/)
+- [ChatGPT and Codex plugin: what it does, its 29 tools and sample requests](https://horosa.org/#chatgpt)
+- [ChatGPT plugin privacy policy](https://horosa.org/privacy)
+- [ChatGPT plugin terms](https://horosa.org/terms)
+- [Support](https://horosa.org/support)
+
+## Downloads and source
+- [macOS app](https://github.com/Horace-Maxwell/Horosa-MacOS/releases/latest)
+- [Windows app](https://github.com/Horace-Maxwell/Horosa-Windows/releases/latest)
+- [Linux app (beta)](https://github.com/Horace-Maxwell/Horosa-Linux/releases/latest)
+- [Apple Watch app](https://apps.apple.com/app/id6812405168)
+- [ChatGPT plugin](https://chatgpt.com/plugins/plugin_asdk_app_6aee791ab12481918a546e97d0d69a2b)
+- [Horosa Skill: 119 techniques as a local MCP server and CLI](https://github.com/Horace-Maxwell/horosa-skill)
+- Remote MCP endpoint (no install): https://mcp.horosa.org/mcp
+
+## ChatGPT and Codex plugin
+- Free, anonymous and read-only: no accounts, no sign-in; inputs and results are never written to disk, a database or logs (in-memory cache for at most 24 hours).
+- 29 tools: 13 for Western and Indian astrology, 14 for Chinese arts, tarot and the calendar, plus a place lookup and a settings check. Each tool's exact input fields are listed in the privacy policy.
+- No lifespan, illness or death readings; no medical, legal or financial advice. Results are cultural and entertainment references.
+- [Service source (AGPL-3.0-only)](https://github.com/Horace-Maxwell/horosa-public-service)
+- [Service status](https://mcp.horosa.org/healthz)

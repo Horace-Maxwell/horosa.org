@@ -1,12 +1,12 @@
 :root {
-  --paper: #f3efe9;
-  --ink: #141416;
-  --dim: #5b5650;
-  --mark: #86601f;
-  --night: #0b0b0c;
-  --moon: #eadfd3;
-  --on-night: #f3ece3;
-  --on-night-dim: #bdb4a9;
+  --paper: #f5f0e6;
+  --ink: #1b1712;
+  --dim: #5f574b;
+  --mark: #85601f;
+  --night: #16130f;
+  --moon: #d3ab5f;
+  --on-night: #efe7d8;
+  --on-night-dim: #a89e8e;
   --sans: -apple-system, "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
   --song: "Songti SC", "STSong", "Noto Serif CJK SC", "Source Han Serif SC", serif;
   --book: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
@@ -14,10 +14,10 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --paper: #151517;
-    --ink: #ece5db;
-    --dim: #b3aba0;
-    --mark: #eadfd3;
+    --paper: #16130f;
+    --ink: #efe7d8;
+    --dim: #a89e8e;
+    --mark: #d3ab5f;
   }
 }
 
